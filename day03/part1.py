@@ -1,4 +1,3 @@
-import collections
 import argparse
 
 def main() -> int:
