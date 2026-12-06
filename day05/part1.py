@@ -1,5 +1,4 @@
 import argparse
-from pathlib import Path
 from typing import Callable
 
 
@@ -46,8 +45,7 @@ def main() -> int:
     if args.example:
         filename = f"example{args.example}.txt"
 
-    filepath = Path(__file__).parent / filename
-    with open(filepath, "r") as file:
+    with open(filename, "r") as file:
         program_input = [_get_command(cmd) for cmd in file.read().split()]
 
     print(solve(program_input))
